@@ -1,0 +1,10 @@
+{
+  "name": "KnockOff Mate",
+  "short_name": "KnockOff",
+  "description": "Fast job capture for Australian tradies.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2e8",
+  "theme_color": "#f6f2e8",
+  "icons": []
+}
